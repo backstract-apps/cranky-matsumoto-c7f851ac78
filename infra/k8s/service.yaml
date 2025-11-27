@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: cranky-matsumoto-c7f851ac78-srv
+spec:
+  selector:
+    app: cranky-matsumoto-c7f851ac78
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
